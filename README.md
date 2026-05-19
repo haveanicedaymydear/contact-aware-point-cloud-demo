@@ -25,7 +25,7 @@ The figure below visualizes a toy object point cloud with a contact heatmap.
 - Brighter regions indicate higher-probability contact areas.
 - The marked center represents the intended contact region.
 
-![Toy Contact Heatmap](outputs/toy_contact_heatmap.png)
+![Toy Contact Heatmap](manifoundation_contact_demo/outputs/toy_contact_heatmap.png)
 
 ## Representation
 
